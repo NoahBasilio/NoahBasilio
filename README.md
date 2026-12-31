@@ -1,6 +1,8 @@
 # 💫 About Me:
 🔭 I’m currently working on a CHIP-8 Emulator in Rust!<br>👯 I’m looking to collaborate on any projects (at my skill level)!<br>🤝 I’m not looking for help right now!<br>🌱 I’m currently learning Java (for APCSA) and Rust!<br>⚡ Fun fact: My love for programming was actually sparked in 5th or 6th grade, when I started using Scratch a lot.
 
+## 🚀 Open Source Contributions:
+* **[supremeinferno/earthlapse](https://github.com/supremeinferno/earthlapse)**: Added an end-to-end Jupyter/Google Colab example notebook (`examples/earthlapse.ipynb`) demonstrating Sentinel-2 satellite timelapse generation, `--water` area analysis, and `matplotlib` visualization.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/idontnoahthing.23) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/32209800) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/basilio_pkmn) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/Basilio_zip) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nbasiliooliveira@gmail.com) 
